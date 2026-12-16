@@ -1,37 +1,74 @@
-# Hans Halili
+<p align="center"><sub>FULL-STACK DEVELOPMENT &nbsp; / &nbsp; APPLIED AI &nbsp; / &nbsp; DATA SYSTEMS</sub></p>
 
-<img align="right" src="https://raw.githubusercontent.com/hanshalili/hanshalili/main/assets/hemi.svg" width="104" height="104" alt="Hemi, a black circle with two white eyes" />
+<h1 align="center">Hans Halili</h1>
 
-**Full-stack applications · AI-powered tools · Data systems**
+<p align="center">I build applications that connect useful interfaces with APIs, data, and AI.<br />Currently building <strong>Hemi</strong> and exploring practical LLM workflows.</p>
 
-I build projects that connect useful interfaces with APIs, data pipelines, and LLM workflows. My work spans AI-assisted research, interactive dashboards, and cloud data infrastructure.
+<p align="center"><a href="https://www.linkedin.com/in/hanshalili/"><strong>Connect on LinkedIn ↗</strong></a> &nbsp; · &nbsp; <a href="#selected-projects">Explore my work ↓</a></p>
 
-<br clear="right" />
+---
 
-## Selected work
+## Building now
 
-| Project | What it does |
-| --- | --- |
-| [**SignalDeck**](https://github.com/hanshalili/SignalDeck) | AI-assisted market research app with a Streamlit dashboard, structured LLM analysis, and LangChain agents. |
-| [**StreamLake**](https://github.com/hanshalili/StreamLake) | Streaming retail analytics pipeline built with Kafka, Flink, Iceberg, and AWS. |
-| [**MarketIntel**](https://github.com/hanshalili/MarketIntel) | Daily market data pipeline that turns API data into BigQuery analytics and an interactive dashboard. |
-| [**Market Intelligence Data Pipeline**](https://github.com/hanshalili/Market-Intelligence-Data-Pipeline) | Market data ingestion and transformation with Airflow, dbt, BigQuery, and Plotly analytics. |
+<table>
+<tr>
+<td width="66%" valign="top">
+<sub>FEATURED PRODUCT &nbsp; / &nbsp; FULL-STACK</sub>
+<h3>Hemi</h3>
+<p>A full-stack prototype that turns private inventory into browsable personal stores.</p>
+<p>Item photos, room displays, search, and saved stores bring the experience together.</p>
+</td>
+<td width="34%" valign="top">
+<sub>STACK</sub>
+<p><strong>Next.js · React · TypeScript</strong><br />Supabase · PostgreSQL</p>
+<sub>STATUS</sub>
+<p>In development<br />Private repository</p>
+</td>
+</tr>
+</table>
+
+## Selected projects
+
+<a href="https://github.com/hanshalili/SignalDeck"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=0&r=SignalDeck&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=0&r=SignalDeck&mode=dark&v=2026-11-11" width="49%" alt="SignalDeck: AI-assisted market research dashboard with structured LLM analysis, tool-using agents, and interactive charts." /></picture></a> <a href="https://github.com/hanshalili/StreamLake"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=1&r=StreamLake&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=1&r=StreamLake&mode=dark&v=2026-11-11" width="49%" alt="StreamLake: Streaming retail analytics pipeline with Kafka, Flink, Iceberg, and AWS." /></picture></a>
+
+<a href="https://github.com/hanshalili/MarketIntel"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=2&r=MarketIntel&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=2&r=MarketIntel&mode=dark&v=2026-11-11" width="49%" alt="MarketIntel: Daily market data pipeline that turns API data into BigQuery analytics and an interactive dashboard." /></picture></a> <a href="https://github.com/hanshalili/Market-Intelligence-Data-Pipeline"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=3&r=Market-Intelligence-Data-Pipeline&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=hanshalili&i=3&r=Market-Intelligence-Data-Pipeline&mode=dark&v=2026-11-11" width="49%" alt="Market Intelligence Data Pipeline: Market data pipeline from Alpha Vantage to BigQuery, with Airflow, dbt, and interactive Plotly analytics." /></picture></a>
+
+<details>
+<summary>Project directory</summary>
+
+- [SignalDeck](https://github.com/hanshalili/SignalDeck) — AI-assisted market research with Streamlit, OpenAI, Anthropic, and LangChain.
+- [StreamLake](https://github.com/hanshalili/StreamLake) — Streaming retail analytics with Kafka, Flink, Iceberg, and AWS.
+- [MarketIntel](https://github.com/hanshalili/MarketIntel) — Daily market data transformed into BigQuery analytics and a dashboard.
+- [Market Intelligence Data Pipeline](https://github.com/hanshalili/Market-Intelligence-Data-Pipeline) — Market data ingestion, dbt transformations, and Plotly analytics.
+
+</details>
 
 ## Toolkit
 
-**Applications & AI**  
-Python · Streamlit · Plotly · LangChain · OpenAI · Anthropic
+| Full-stack | AI & applications | Data & infrastructure |
+| --- | --- | --- |
+| TypeScript · React · Next.js | Python · LangChain · Streamlit | SQL · PostgreSQL · BigQuery |
+| Supabase | OpenAI · Anthropic · Plotly | Airflow · dbt · Kafka · Docker · Terraform |
 
-**Data & infrastructure**  
-SQL · BigQuery · Airflow · dbt · Kafka · Docker · Terraform · AWS · GCP
+<details>
+<summary>Public repository language mix</summary>
 
-## Current focus
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=hanshalili&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=hanshalili&mode=dark&v=2026-11-11" width="100%" alt="Language mix across Hans Halili's public repositories, provided by GitSkins" />
+</picture>
 
-- Building full-stack applications and integrating LLMs into useful product workflows.
-- Making projects easier to run, test, and understand through clear documentation.
+</details>
 
-## Connect
+## Activity
 
-[LinkedIn](https://www.linkedin.com/in/hanshalili/)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=hanshalili&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=hanshalili&mode=dark&v=2026-11-11" width="100%" alt="Hans Halili's contribution activity over the last 26 weeks, provided by GitSkins" />
+</picture>
 
-Explore the pinned repositories below for source code, architecture, and setup instructions.
+---
+
+<p align="center"><a href="https://www.linkedin.com/in/hanshalili/"><strong>Let’s connect on LinkedIn ↗</strong></a></p>
+
+<p align="center"><sub>Project and activity cards by <a href="https://www.gitskins.com/readme-generator">GitSkins</a> · Commit Metro</sub></p>
