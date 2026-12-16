@@ -30,4 +30,8 @@ SQL · BigQuery · Airflow · dbt · Kafka · Docker · Terraform · AWS · GCP
 - Building full-stack applications and integrating LLMs into useful product workflows.
 - Making projects easier to run, test, and understand through clear documentation.
 
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/hanshalili/)
+
 Explore the pinned repositories below for source code, architecture, and setup instructions.
