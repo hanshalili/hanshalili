@@ -1,6 +1,6 @@
-<img align="right" src="https://raw.githubusercontent.com/hanshalili/hanshalili/main/assets/hemi.svg" width="104" height="104" alt="Hemi, a black circle with two white eyes" />
-
 # Hans Halili
+
+<img align="right" src="https://raw.githubusercontent.com/hanshalili/hanshalili/main/assets/hemi.svg" width="104" height="104" alt="Hemi, a black circle with two white eyes" />
 
 **Full-stack applications · AI-powered tools · Data systems**
 
