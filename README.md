@@ -1,24 +1,66 @@
-# Hans Halili
+## Projects
 
-**Full-stack and AI projects**
+[Interactive portfolio](https://hanshalili.github.io/) · [LinkedIn](https://www.linkedin.com/in/hanshalili/)
 
-I build web applications, AI-assisted research tools, and data pipelines.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-[Portfolio](https://hanshalili.github.io/) · [LinkedIn](https://www.linkedin.com/in/hanshalili/)
+**[Hemi Bitcoin](https://github.com/hanshalili/hemi-bitcoin)** · [Dashboard](https://hemi.go.altare.global/)
 
-## Hemi Bitcoin
+Compare Bitcoin forecasts with actual exchange prices across four time horizons.
 
-A live BTC/USD dashboard that forecasts four time horizons, saves each issued forecast, and scores it against the exchange prices that follow. Built with Node.js and deployed from GitHub to Altare.
+`JavaScript` `Node.js` `Docker`
 
-[Open Hemi](https://hemi.go.altare.global/) · [Source](https://github.com/hanshalili/hemi-bitcoin)
+</td>
+<td width="50%" valign="top">
 
-## Selected projects
+**[SignalDeck](https://github.com/hanshalili/SignalDeck)**
 
-- **SignalDeck** combines structured LLM analysis, a tool-using LangChain agent, and a Streamlit dashboard for market research. [Source](https://github.com/hanshalili/SignalDeck)
-- **StreamLake** processes retail events with Kafka and Flink, stores them in Iceberg on S3, and queries them with Athena. [Source](https://github.com/hanshalili/StreamLake)
-- **Market Intelligence Data Pipeline** orchestrates daily market data with Airflow, models it with dbt and BigQuery, and visualizes it with Plotly. [Source](https://github.com/hanshalili/Market-Intelligence-Data-Pipeline)
-- **MarketIntel** turns daily market API data into BigQuery models and an interactive dashboard. [Source](https://github.com/hanshalili/MarketIntel)
+Explore market data with a research agent that uses tools and returns structured analysis.
 
-## In development
+`Python` `LangChain` `Streamlit`
 
-**Hemi** is a separate private commerce prototype built with Next.js, TypeScript, and Supabase. It turns personal inventory into browsable stores with item photos, room displays, and search.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[StreamLake](https://github.com/hanshalili/StreamLake)**
+
+Stream retail orders, payments and shipments into Iceberg tables for SQL analysis.
+
+`Kafka` `Flink` `Iceberg` `AWS`
+
+</td>
+<td width="50%" valign="top">
+
+**[Market Intelligence Pipeline](https://github.com/hanshalili/Market-Intelligence-Data-Pipeline)**
+
+Track Apple and Tesla against the S&P 500 ETF SPY with daily data and rolling metrics.
+
+`Airflow` `BigQuery` `dbt` `Plotly`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[MarketIntel](https://github.com/hanshalili/MarketIntel)**
+
+Compare four tech stocks with VOO using cumulative returns and daily price charts.
+
+`Python` `BigQuery` `Chart.js`
+
+</td>
+<td width="50%" valign="top">
+
+**[Terrain Lab](https://github.com/hanshalili/hanshalili.github.io/blob/main/terrain.js)** · [Try it](https://hanshalili.github.io/#terrain)
+
+Adjust the water level on a simulated landscape and export its elevation grid.
+
+`JavaScript` `Canvas` `CSV`
+
+</td>
+</tr>
+</table>
