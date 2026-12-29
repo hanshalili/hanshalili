@@ -1,66 +1,20 @@
-## Projects
+I build websites, data pipelines and AI tools.
 
-[Interactive portfolio](https://hanshalili.github.io/) · [LinkedIn](https://www.linkedin.com/in/hanshalili/)
+[Portfolio](https://hanshalili.github.io/) · [LinkedIn](https://www.linkedin.com/in/hanshalili/)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Featured: Home Improvement Depot
 
-**[Hemi Bitcoin](https://github.com/hanshalili/hemi-bitcoin)** · [Dashboard](https://hemi.go.altare.global/)
+**[Live site](https://thehomeimprovementdepot.com)** · [Code](https://github.com/hanshalili/home-improvement-depot)
 
-Compare Bitcoin forecasts with actual exchange prices across four time horizons.
+The website for a home improvement showroom in El Centro, California. Customers browse 128 products and send quote requests, and the store manages them from a private dashboard.
 
-`JavaScript` `Node.js` `Docker`
+`TypeScript` `Next.js` `React` `SQLite` `Cloudflare`
 
-</td>
-<td width="50%" valign="top">
+## More projects
 
-**[SignalDeck](https://github.com/hanshalili/SignalDeck)**
-
-Explore market data with a research agent that uses tools and returns structured analysis.
-
-`Python` `LangChain` `Streamlit`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[StreamLake](https://github.com/hanshalili/StreamLake)**
-
-Stream retail orders, payments and shipments into Iceberg tables for SQL analysis.
-
-`Kafka` `Flink` `Iceberg` `AWS`
-
-</td>
-<td width="50%" valign="top">
-
-**[Market Intelligence Pipeline](https://github.com/hanshalili/Market-Intelligence-Data-Pipeline)**
-
-Track Apple and Tesla against the S&P 500 ETF SPY with daily data and rolling metrics.
-
-`Airflow` `BigQuery` `dbt` `Plotly`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**[MarketIntel](https://github.com/hanshalili/MarketIntel)**
-
-Compare four tech stocks with VOO using cumulative returns and daily price charts.
-
-`Python` `BigQuery` `Chart.js`
-
-</td>
-<td width="50%" valign="top">
-
-**[Terrain Lab](https://github.com/hanshalili/hanshalili.github.io/blob/main/terrain.js)** · [Try it](https://hanshalili.github.io/#terrain)
-
-Adjust the water level on a simulated landscape and export its elevation grid.
-
-`JavaScript` `Canvas` `CSV`
-
-</td>
-</tr>
-</table>
+| Project | What it does | Built with |
+| --- | --- | --- |
+| **[StreamLake](https://github.com/hanshalili/StreamLake)** | Streams simulated retail orders, payments and shipments into tables you can query with SQL | Kafka, Flink, Iceberg, AWS |
+| **[Hemi Bitcoin](https://github.com/hanshalili/hemi-bitcoin)** · [Live](https://hemi.go.altare.global/) | Forecasts the Bitcoin price and scores every forecast against the real result | JavaScript, Node.js, Docker |
+| **[SignalDeck](https://github.com/hanshalili/SignalDeck)** | Researches stocks with an AI agent that returns structured summaries | Python, LangChain, Streamlit |
+| **[MarketIntel](https://github.com/hanshalili/MarketIntel)** | Compares four tech stocks with the S&P 500 using a daily data pipeline | Airflow, BigQuery, dbt |
