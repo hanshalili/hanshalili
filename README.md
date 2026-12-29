@@ -15,6 +15,6 @@ The website for a home improvement showroom in El Centro, California. Customers 
 | Project | What it does | Built with |
 | --- | --- | --- |
 | **[StreamLake](https://github.com/hanshalili/StreamLake)** | Streams simulated retail orders, payments and shipments into tables you can query with SQL | Kafka, Flink, Iceberg, AWS |
-| **[Hemi](https://github.com/hanshalili/hemi)** · [Live](https://hemi.go.altare.global/) | Forecasts the Bitcoin price and scores every forecast against the real result | JavaScript, Node.js, Docker |
+| **[Hemi](https://github.com/hanshalili/hemi)** · [Live](https://hemi.go.altare.global/) | Predicts how far Bitcoin is likely to move in the next 1 to 8 hours, then checks itself against real prices | JavaScript, Node.js, Docker |
 | **[SignalDeck](https://github.com/hanshalili/SignalDeck)** | Researches stocks with an AI agent that returns structured summaries | Python, LangChain, Streamlit |
 | **[MarketIntel](https://github.com/hanshalili/MarketIntel)** | Compares four tech stocks with the S&P 500 using a daily data pipeline | Airflow, BigQuery, dbt |
